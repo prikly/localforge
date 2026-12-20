@@ -1,0 +1,31 @@
+{
+  "name": "localforge",
+  "version": "1.0.0",
+  "description": "Local-first Git forge and open-source contribution simulator with real Git Smart HTTP, automated CI checks, and AI maintainer reviews.",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "dev": "node scripts/dev.js",
+    "dev:server": "node server/index.js",
+    "dev:client": "vite --config client/vite.config.js",
+    "build": "vite build --config client/vite.config.js",
+    "start": "node server/index.js",
+    "test": "node --test tests/integration.test.js tests/setupOllama.test.js"
+  },
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "dependencies": {
+    "express": "^4.21.2"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "dompurify": "^3.2.4",
+    "lucide-react": "^0.469.0",
+    "marked": "^15.0.6",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^7.1.1",
+    "vite": "^6.0.7"
+  }
+}
